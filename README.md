@@ -17,6 +17,8 @@
 
 WristNav is a free, open-source iOS app for motorcycle navigation in Vietnam. Choose a route on Apple Maps, follow progress on your iPhone and receive short turn instructions in Vietnamese through the watch's existing notification system.
 
+> **Development paused after OSS1.** The source and setup guides remain available for anyone who wants to try WristNav, fork it or explore support for other devices. Future ideas are collected in the [roadmap](docs/ROADMAP.md).
+
 <table>
   <tr>
     <th>iPhone · Route selection</th>
@@ -112,9 +114,9 @@ GPS fixes or simulated movement → navigation engine ←───┘
 
 ## Roadmap and contributions
 
-The [roadmap](docs/ROADMAP.md) starts with a community request for **customizable turn reminder distances**. Current settings control detail and automatic timing. Custom distances, reliability measurements, wider device testing, community beta testing and App Store preparation are proposals.
+The roadmap records ideas from N1.0 to N2.0, including customizable turn reminders, reliability measurements, broader device testing, community beta testing and App Store preparation. These ideas have no implementation schedule. [Roadmap](docs/ROADMAP.md)
 
-Fork the repo and follow [CONTRIBUTING.md](CONTRIBUTING.md). For a device report, include your model, firmware, app version and what appeared on the watch. Remove private locations and identifiers first. See the [development history](docs/DEVELOPMENT_HISTORY.md) for earlier design decisions and [WristNav OS](https://github.com/hoangpixel/WristNav-OS) for the separate embedded research project.
+Community forks and contributions are welcome. If you explore another watch, share its model and firmware, the WristNav version and what appeared on the device. Remove private locations and identifiers before sharing. [Contributing guide](CONTRIBUTING.md) · [Development history](docs/DEVELOPMENT_HISTORY.md) · [WristNav OS](https://github.com/hoangpixel/WristNav-OS)
 
 ## Credits and license
 
