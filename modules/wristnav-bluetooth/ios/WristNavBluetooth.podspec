@@ -3,7 +3,7 @@ Pod::Spec.new do |s|
   s.version = '0.1.0'
   s.summary = 'Foreground Bluetooth diagnostics for WristNav'
   s.homepage = 'https://github.com/hoangpixel/WristNav'
-  s.license = { :type => 'UNLICENSED' }
+  s.license = { :type => 'MIT' }
   s.author = 'WristNav'
   s.platform = :ios, '16.4'
   s.source = { :git => 'https://github.com/hoangpixel/WristNav.git' }

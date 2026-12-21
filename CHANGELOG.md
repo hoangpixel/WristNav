@@ -1,6 +1,14 @@
 # Lịch sử thay đổi
 
-## 0.4.0 · Nghiên cứu
+## Unreleased · OSS1
+
+- Added English onboarding, contributor guidance, device evidence, a [roadmap](docs/ROADMAP.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
+- Preserved the [development log](docs/DEVELOPMENT_HISTORY.md), [setup guide](docs/SETUP.md) and [test procedures](docs/TESTING.md) in Vietnamese.
+- Licensed original project code under MIT and retained the private npm package flag. No runtime changes.
+
+The latest tag is [v0.3.4.2](https://github.com/hoangpixel/WristNav/tree/v0.3.4.2). The 0.4.0 section records research on main.
+
+## 0.4.0 · Nghiên cứu (unreleased)
 
 - Phase 4.1 hiển thị vệt xám sau điểm tiến độ và tuyến xanh phía trước, dùng quãng đường đã khớp của Navigation Engine cho mô phỏng, GPS thật và GPS nền.
 - Dừng timer mô phỏng trong nền và tự tiếp tục phiên đang chạy khi trở lại iOS, giữ vị trí cũ và tránh phát lại thông báo. Phiên người dùng đã tạm dừng hoặc kết thúc vẫn giữ trạng thái.
