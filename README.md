@@ -27,7 +27,7 @@ WristNav is a free, open-source iOS app for motorcycle navigation in Vietnam. Ch
     <td align="center"><img src="docs/assets/redmiwatch5nhanthongbao.png" width="408" alt="Physical Redmi Watch 5 Active displaying the WristNav notification Rẽ trái sau 100 m."></td>
   </tr>
   <tr>
-    <td>The iPhone UI illustration uses a simulated route. It does not show an actual trip.</td>
+    <td>The iPhone map image was edited with AI to illustrate the interface with a simulated route and protect personal location information.</td>
     <td>The watch photo shows a test instruction in Vietnamese meaning “Turn left in 100 m.”</td>
   </tr>
 </table>
